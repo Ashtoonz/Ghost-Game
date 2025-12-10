@@ -1,0 +1,9 @@
+sprites/slug/attack/left/0.png
+sprites/slug/attack/left/1.png
+sprites/slug/attack/left/2.png
+sprites/slug/attack/left/3.png
+sprites/slug/attack/left/4.png
+sprites/slug/attack/left/5.png
+sprites/slug/attack/left/6.png
+sprites/slug/attack/left/7.png
+sprites/slug/attack/left/8.png

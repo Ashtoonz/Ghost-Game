@@ -1,0 +1,3 @@
+sprites/player/dash/right/0.png
+sprites/player/dash/right/1.png
+sprites/player/dash/right/2.png

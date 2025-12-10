@@ -1,0 +1,4 @@
+sprites/bat/idle/right/0.png
+sprites/bat/idle/right/1.png
+sprites/bat/idle/right/2.png
+sprites/bat/idle/right/3.png

@@ -1,0 +1,7 @@
+sprites/particle/player_death_particle/0.png
+sprites/particle/player_death_particle/1.png
+sprites/particle/player_death_particle/2.png
+sprites/particle/player_death_particle/3.png
+sprites/particle/player_death_particle/4.png
+sprites/particle/player_death_particle/5.png
+sprites/particle/player_death_particle/6.png

@@ -1,0 +1,5 @@
+sprites/player/stun/left/0.png
+sprites/player/stun/left/1.png
+sprites/player/stun/left/2.png
+sprites/player/stun/left/3.png
+sprites/player/stun/left/4.png

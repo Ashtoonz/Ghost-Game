@@ -1,0 +1,1 @@
+sprites/slug/air/right/0.png

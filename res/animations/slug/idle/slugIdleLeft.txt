@@ -1,0 +1,7 @@
+sprites/slug/idle/left/0.png
+sprites/slug/idle/left/1.png
+sprites/slug/idle/left/2.png
+sprites/slug/idle/left/3.png
+sprites/slug/idle/left/4.png
+sprites/slug/idle/left/5.png
+sprites/slug/idle/left/6.png

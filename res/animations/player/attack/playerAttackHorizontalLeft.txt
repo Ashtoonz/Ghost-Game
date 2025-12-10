@@ -1,0 +1,6 @@
+sprites/player/attack/horizontal/left/0.png
+sprites/player/attack/horizontal/left/1.png
+sprites/player/attack/horizontal/left/2.png
+sprites/player/attack/horizontal/left/3.png
+sprites/player/attack/horizontal/left/4.png
+sprites/player/attack/horizontal/left/5.png

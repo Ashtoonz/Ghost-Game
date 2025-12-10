@@ -1,0 +1,4 @@
+sprites/player/attack/stab/right/0.png
+sprites/player/attack/stab/right/1.png
+sprites/player/attack/stab/right/2.png
+sprites/player/attack/stab/right/3.png

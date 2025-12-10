@@ -1,0 +1,17 @@
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/0.png
+sprites/player/death/left/1.png
+sprites/player/death/left/2.png
+sprites/player/death/left/3.png
+sprites/player/death/left/4.png
+sprites/player/death/left/5.png
+sprites/player/death/left/6.png
+sprites/player/death/left/7.png

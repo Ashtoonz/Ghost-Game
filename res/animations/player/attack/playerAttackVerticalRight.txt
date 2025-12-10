@@ -1,0 +1,6 @@
+sprites/player/attack/vertical/right/0.png
+sprites/player/attack/vertical/right/1.png
+sprites/player/attack/vertical/right/2.png
+sprites/player/attack/vertical/right/3.png
+sprites/player/attack/vertical/right/4.png
+sprites/player/attack/vertical/right/5.png

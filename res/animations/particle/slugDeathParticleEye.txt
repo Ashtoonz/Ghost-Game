@@ -1,0 +1,16 @@
+sprites/particle/slug_death_particle_eye/0.png
+sprites/particle/slug_death_particle_eye/1.png
+sprites/particle/slug_death_particle_eye/2.png
+sprites/particle/slug_death_particle_eye/3.png
+sprites/particle/slug_death_particle_eye/4.png
+sprites/particle/slug_death_particle_eye/5.png
+sprites/particle/slug_death_particle_eye/6.png
+sprites/particle/slug_death_particle_eye/7.png
+sprites/particle/slug_death_particle_eye/8.png
+sprites/particle/slug_death_particle_eye/9.png
+sprites/particle/slug_death_particle_eye/10.png
+sprites/particle/slug_death_particle_eye/11.png
+sprites/particle/slug_death_particle_eye/12.png
+sprites/particle/slug_death_particle_eye/13.png
+sprites/particle/slug_death_particle_eye/14.png
+sprites/particle/slug_death_particle_eye/15.png

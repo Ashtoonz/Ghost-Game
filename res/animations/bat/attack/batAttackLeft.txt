@@ -1,0 +1,12 @@
+sprites/bat/attack/left/0.png
+sprites/bat/attack/left/1.png
+sprites/bat/attack/left/2.png
+sprites/bat/attack/left/3.png
+sprites/bat/attack/left/4.png
+sprites/bat/attack/left/5.png
+sprites/bat/attack/left/6.png
+sprites/bat/attack/left/7.png
+sprites/bat/attack/left/8.png
+sprites/bat/attack/left/8.png
+sprites/bat/attack/left/8.png
+sprites/bat/attack/left/8.png

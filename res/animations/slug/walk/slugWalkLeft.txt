@@ -1,0 +1,4 @@
+sprites/slug/walk/left/0.png
+sprites/slug/walk/left/1.png
+sprites/slug/walk/left/2.png
+sprites/slug/walk/left/3.png
